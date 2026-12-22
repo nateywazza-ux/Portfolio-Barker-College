@@ -7,4 +7,5 @@ At Barker College, I believe I will thrive with this academic opportunity for me
 
 *My games include:*
 
-[Soccer (2P) (2)](./Soccer%20(2P)%20(2).html)
+* [Play Soccer (2P)](https://github.io)
+
