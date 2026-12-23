@@ -9,5 +9,5 @@ Games that I will show you below are games that I have coded and designed
 *My games include:*
 
 * [Play Soccer (2P)](https://nateywazza-ux.github.io/Portfolio-Barker-College/soccer.html)
-* * [Play Hangman](https://nateywazza-ux.github.io/Portfolio-Barker-College/hangman.html)
+* [Play Hangman](https://nateywazza-ux.github.io/Portfolio-Barker-College/hangman.html)
 
